@@ -7,7 +7,7 @@ const latestQuestion = document.getElementById("latestQuestion");
 const questionText = document.getElementById("questionText");
 
 // replace this with your deployed cloudflare worker url
-const workerURL = "loreal-chatbot-api.dishaadbhat.workers.dev";
+const workerURL = "https://loreal-chatbot-api.dishaadbhat.workers.dev";
 
 let messages = [];
 
